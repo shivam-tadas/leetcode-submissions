@@ -29,14 +29,14 @@ class Solution {
                 if (pos[0] > -1 && pos[0] < m 
                     && pos[1] > -1 && pos[1] < n
                     && grid[pos[0]][pos[1]] == 1) {
-                    System.out.println(pos[0] + "-" + pos[1]);
+                    // System.out.println(pos[0] + "-" + pos[1]);
                     grid[pos[0]][pos[1]] = 2;
                 }
             }
 
-            for (int i = 0; i < m; i++)
-                System.out.println(Arrays.toString(grid[i]));
-            System.out.println();
+            // for (int i = 0; i < m; i++)
+            //     System.out.println(Arrays.toString(grid[i]));
+            // System.out.println();
 
             flag = true;
             for (int i = 0; i < m; i++)
